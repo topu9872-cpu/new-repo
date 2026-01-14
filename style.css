@@ -186,3 +186,25 @@ margin: 4rem;
     background-color:rgba(255, 144, 14, 0.1) ;
     
 }
+ @media screen and ( max-width:476px){
+    .box-container{
+        display:grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-column: span 1;
+        width:100%;
+        margin: 0px auto;
+    }
+    .sponsors-img{
+        display:grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-column: span 1;
+        margin: 30px;
+    }
+    .sponsors-img img{
+        margin:1rem;
+
+    }
+.box-texts{
+margin-left: 0px;
+}
+}
